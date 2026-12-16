@@ -129,7 +129,7 @@ anotadas (camada verde):
 
 ```powershell
 $env:WORK_DIRS  = "$HOME\Digital_Eye_DICOM\work_dirs"
-$env:VINDR_ROOT = "D:\Dataset_VinDR-Mammo\vindr-mammo-...-1.0.0"
+$env:VINDR_ROOT = "D:\Projetos da PUC\Dataset_VinDR-Mammo\vindr-mammo-...-1.0.0"
 $env:ENSEMBLE   = "1"
 python verificar.py
 python -m uvicorn main:app --port 8000

@@ -233,3 +233,16 @@ le a lista `MODELOS` do `VinDR_ensemble.py` (sem importar o mmdet), usa a mesma 
 (ensemble e o padrao sem `CONFIG`/`CHECKPOINT`; `ENSEMBLE=0` forca o modelo unico) e mantem as subpastas
 de `work_dirs` com `WORK_DIRS` (ex.: `sementes/r50aug_s2`). Logs dos experimentos de 12 a 19/11 copiados
 de `work_dirs/` para `resultados/logs/` (98 arquivos; sem IDs do VinDr).
+
+---
+
+## 11. Caminhos do HD externo em D:\Projetos da PUC (registrado em 15/12)
+
+**O que era:** os 4 `rodar_*.ps1` testavam `D:\Dataset_VinDR-Mammo`, o `avaliar_fp_normais.py` procurava o
+backup dos pesos em `D:\TCC_backup\work_dirs` e o exemplo do `COMO_RODAR.md` usava o caminho antigo.
+
+**O que mudou (pedido do Rafael):** so o caminho, agora dentro de `D:\Projetos da PUC\`. Nenhuma mudanca de
+logica. Os atalhos (junctions) de `data/` foram recriados no PC para o mesmo lugar (ficam fora do git).
+
+**Por que:** as pastas dos datasets e do backup mudaram de lugar no HD. Com o caminho antigo, os scripts de
+treino paravam com "HD D: desconectado" e o `avaliar_fp_normais.py` nao achava os pesos do backup.

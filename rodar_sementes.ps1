@@ -4,7 +4,7 @@
 # Uso (da raiz do clone, com o venv ativo):  .\rodar_sementes.ps1
 # Para recomecar de onde parou, apague da lista os que ja terminaram (tem best_*.pth e teste\).
 
-if (-not (Test-Path 'D:\Dataset_VinDR-Mammo')) { Write-Host 'HD D: desconectado. Abortando.'; exit 1 }
+if (-not (Test-Path 'D:\Projetos da PUC\Dataset_VinDR-Mammo')) { Write-Host 'HD D: desconectado. Abortando.'; exit 1 }
 
 $configs = @(
   'configs/sementes/r50_s0.py', 'configs/sementes/r18_s0.py', 'configs/sementes/r50rot_s0.py',

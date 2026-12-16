@@ -20,7 +20,7 @@ Uso (da raiz do clone, com o venv ativo):
   python avaliar_fp_normais.py --max 0          # todas as normais do teste
   python avaliar_fp_normais.py --configs configs/sementes/r50aug_s2.py
 Checkpoints: work_dir do config; se nao houver best_*.pth la, procura em
-D:\\TCC_backup\\work_dirs (ou em --backup).
+D:\\Projetos da PUC\\TCC_backup\\work_dirs (ou em --backup).
 """
 import argparse
 import glob
@@ -37,7 +37,7 @@ from metricas import tpr_fppi
 
 CONFIGS_PADRAO = ([f'configs/sementes/r50aug_s{i}.py' for i in range(3)] +
                   [f'configs/sementes/r50augneg_s{i}.py' for i in range(3)])
-BACKUP_PADRAO = r'D:\TCC_backup\work_dirs'
+BACKUP_PADRAO = r'D:\Projetos da PUC\TCC_backup\work_dirs'
 LIMIARES = (0.3, 0.5, 0.7)
 ALVOS_FPPI = (0.25, 0.5, 1.0)
 
